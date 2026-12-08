@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; max-width: 760px; margin: auto; padding: 16px; }
+input { padding: 8px; margin: 4px 0; max-width: 100%; box-sizing: border-box; }
+button { padding: 8px 14px; cursor: pointer; }
+.wide { width: 100%; }
+.paper { border-bottom: 1px solid #ddd; padding: 10px 0; }
+.msg { background: #fff3cd; color: #333; padding: 10px; }
+small { color: #666; }
+select, textarea { padding: 8px; margin: 4px 0; max-width: 100%; box-sizing: border-box; }
+iframe { width: 100%; height: 70vh; border: 1px solid #ddd; }
